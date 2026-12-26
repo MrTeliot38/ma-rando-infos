@@ -23,6 +23,8 @@ Gratuite, sans compte, sans publicité, sans suivi.
 - **Fiche PDF** à imprimer : carte, profil, conseils.
 - **Cartes hors ligne** : Plan IGN et OpenStreetMap, par zone, avec mise à jour proposée en Wi-Fi.
 - **Sécurité** : message à un proche avec l'heure de retour prévue, envoi de la position, alerte de batterie.
+- **Transfert** : repères, itinéraires et sorties dans un seul fichier, pour changer de téléphone.
+- **Nouvelles versions** : l'appli vous prévient, rien ne s'installe tout seul.
 - **Import et export** : GPX ; lecture des fichiers KML, KMZ et GeoJSON (Cartes IGN, Visorando…).
 
 ## Installer
