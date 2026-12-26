@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ma Rando : politique de confidentialité</title>
+  <meta name="description" content="Quelles données l'application de randonnée Ma Rando utilise, où elles vont et comment les supprimer.">
+  <meta name="theme-color" content="#f7f5ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#171c19" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="icone.png" type="image/png">
+  <style>
+    :root { color-scheme: light dark; --fond: #f7f5ee; --texte: #1c2620; --discret: #59645c; --trait: #dedbcd; --vert: #1f5c3a; }
+    @media (prefers-color-scheme: dark) { :root { --fond: #171c19; --texte: #e7eae4; --discret: #a9b4ab; --trait: #353d37; --vert: #8fd0a4; } }
+    body { margin: 0; padding: 2rem 1.1rem 4rem; background: var(--fond); color: var(--texte); font: 17px/1.6 system-ui, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 42rem; margin: 0 auto; }
+    .entete { display: flex; gap: 1rem; align-items: center; }
+    .entete img { width: 56px; height: 56px; border-radius: 14px; }
+    h1 { font-size: 1.6rem; line-height: 1.25; margin: 0; text-wrap: balance; }
+    h2 { font-size: 1.2rem; line-height: 1.3; margin: 2.4rem 0 .5rem; }
+    .date { color: var(--discret); margin: .75rem 0 1.5rem; }
+    a { color: var(--vert); }
+    ul { padding-left: 1.25rem; }
+    li { margin: .4rem 0; }
+    dl { margin: 1rem 0; border-top: 1px solid var(--trait); }
+    dl > div { padding: .85rem 0; border-bottom: 1px solid var(--trait); }
+    dt { font-weight: 600; }
+    dd { margin: .15rem 0 0; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="entete">
+    <img src="icone.png" alt="">
+    <h1>Politique de confidentialité de Ma Rando</h1>
+  </div>
+  <p class="date">Dernière mise à jour : 26 décembre 2026</p>
+
+  <p>Ma Rando est une application Android de randonnée à pied, publiée par MrTeliot38, un particulier. Cette page explique quelles données l'application utilise, où elles vont et comment les supprimer.</p>
+
+  <h2>En résumé</h2>
+  <ul>
+    <li>Pas de compte, pas de publicité, pas d'outil de mesure d'audience.</li>
+    <li>Votre position, vos sorties, vos itinéraires et vos repères sont enregistrés sur votre téléphone. L'éditeur n'y a pas accès et n'a pas de serveur.</li>
+    <li>Pour afficher les cartes et chercher un lieu, l'application interroge des services de cartographie. Ils reçoivent ce qui est décrit plus bas.</li>
+    <li>Aucune donnée n'est vendue, ni utilisée pour de la publicité.</li>
+  </ul>
+
+  <h2>Votre position</h2>
+  <p>Avec votre autorisation, Ma Rando utilise la position précise de votre téléphone pour vous situer sur la carte, calculer un itinéraire, vous guider et enregistrer votre sortie. Ces calculs se font sur le téléphone.</p>
+  <p>Quand vous lancez un guidage ou un enregistrement, la position continue d'être relevée même si l'écran est éteint ou si vous ouvrez une autre application. Une notification reste affichée pendant tout ce temps. Le relevé s'arrête quand vous touchez Terminer.</p>
+  <p>Vous pouvez retirer l'autorisation à tout moment dans les réglages d'Android. La carte et la recherche restent alors utilisables, sans guidage.</p>
+
+  <h2>Ce qui est enregistré sur votre téléphone</h2>
+  <p>Vos sorties (tracé, heures, altitudes), vos itinéraires, vos repères, vos réglages et les cartes téléchargées. Si l'application s'arrête brutalement, elle garde aussi un rapport technique : version de l'application et d'Android, modèle du téléphone, date et erreur rencontrée. Ce rapport ne contient pas votre position.</p>
+  <p>Si la sauvegarde Google de votre téléphone est activée, Android peut copier vos sorties, itinéraires, repères et réglages sur votre propre compte Google. L'éditeur n'y a pas accès.</p>
+
+  <h2>Ce qui part vers Internet</h2>
+  <p>L'application interroge directement ces services, par des connexions chiffrées (HTTPS). Comme pour tout site web, ils reçoivent l'adresse IP de votre connexion, avec le nom et la version de l'application.</p>
+  <dl>
+    <div>
+      <dt>Recherche d'un lieu : <a href="https://cartes.gouv.fr/donnees-personnelles/">Géoplateforme de l'IGN</a></dt>
+      <dd>Le texte tapé, au fil de la saisie, et votre position arrondie à un kilomètre environ, pour proposer d'abord les lieux proches. Si votre position n'est pas connue, c'est le centre de la carte affichée, arrondi de la même façon.</dd>
+    </div>
+    <div>
+      <dt>Cartes : Géoplateforme de l'IGN et <a href="https://openfreemap.org/privacy/">OpenFreeMap</a></dt>
+      <dd>La zone de carte affichée ou téléchargée. Quand la carte vous suit, cette zone correspond à l'endroit où vous êtes. Une zone déjà téléchargée s'affiche depuis le téléphone.</dd>
+    </div>
+    <div>
+      <dt>Chemins : <a href="https://brouter.de/brouter/">brouter.de</a></dt>
+      <dd>Le nom du fichier de la région à télécharger, un carré de plusieurs centaines de kilomètres de côté.</dd>
+    </div>
+  </dl>
+  <p>L'éditeur ne reçoit pas ces demandes. Chaque service applique ses propres règles, notamment sur la durée de conservation de ses journaux.</p>
+
+  <h2>Ce que vous choisissez d'envoyer</h2>
+  <p>Votre position, un message à un proche, une trace, une sauvegarde ou un rapport d'arrêt ne partent que si vous le demandez, avec l'application que vous choisissez : SMS, messagerie ou autre. Les messages contiennent un lien Google Maps vers le lieu indiqué. Ma Rando ne lit ni vos contacts ni vos messages.</p>
+
+  <h2>Voix</h2>
+  <p>Les indications sont lues par la synthèse vocale installée sur votre téléphone. Elle reçoit le texte à prononcer, par exemple « tournez à gauche », et applique ses propres règles.</p>
+
+  <h2>Google Play</h2>
+  <p>Google peut fournir à l'éditeur des statistiques d'installation et des rapports de plantage qui ne disent pas qui vous êtes, selon les réglages de votre téléphone. Les <a href="https://policies.google.com/privacy?hl=fr">règles de confidentialité de Google</a> s'appliquent.</p>
+
+  <h2>Conserver et supprimer vos données</h2>
+  <ul>
+    <li>Vos données restent sur votre téléphone tant que vous ne les supprimez pas.</li>
+    <li>Vous pouvez supprimer chaque sortie, itinéraire, repère ou carte dans l'application.</li>
+    <li>Désinstaller Ma Rando efface tout ce qu'elle a enregistré sur le téléphone.</li>
+    <li>Une copie faite par la sauvegarde Google se supprime dans votre compte Google. Les fichiers que vous avez exportés ou partagés se suppriment là où vous les avez mis.</li>
+  </ul>
+
+  <h2>Enfants</h2>
+  <p>Ma Rando ne s'adresse pas spécialement aux enfants.</p>
+
+  <h2>Vos droits et contact</h2>
+  <p>L'éditeur ne détient aucune donnée venant de l'application. Si vous lui écrivez, il utilise votre adresse et votre message uniquement pour vous répondre, puis les supprime une fois la demande réglée. Vous pouvez demander à les consulter ou à les effacer plus tôt.</p>
+  <p>Pour toute question sur vos données : <a href="mailto:mrteliot38@ikmail.com">mrteliot38@ikmail.com</a>.</p>
+  <p>Si la réponse ne vous convient pas, vous pouvez vous adresser à la <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>.</p>
+
+  <h2>Modifications</h2>
+  <p>Cette page sera mise à jour si l'application change sa façon d'utiliser les données. La date en haut indique la dernière modification.</p>
+</main>
+</body>
+</html>
