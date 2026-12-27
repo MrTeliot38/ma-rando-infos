@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sentiers et Pistes : GPS de randonnée, vélo et 4x4</title>
+  <meta name="description" content="Touchez un point sur la carte, l'appli trouve le chemin et vous guide, même sans réseau. Gratuite, sans compte, sans publicité.">
+  <meta name="theme-color" content="#f7f5ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#171c19" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="icone.png" type="image/png">
+  <style>
+    :root { color-scheme: light dark; --fond: #f7f5ee; --texte: #1c2620; --discret: #59645c; --trait: #dedbcd; --vert: #1f5c3a; }
+    @media (prefers-color-scheme: dark) { :root { --fond: #171c19; --texte: #e7eae4; --discret: #a9b4ab; --trait: #353d37; --vert: #8fd0a4; } }
+    body { margin: 0; padding: 2rem 1.1rem 4rem; background: var(--fond); color: var(--texte); font: 17px/1.6 system-ui, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 42rem; margin: 0 auto; }
+    .entete { display: flex; gap: 1rem; align-items: center; }
+    .entete img { width: 56px; height: 56px; border-radius: 14px; }
+    h1 { font-size: 1.6rem; line-height: 1.25; margin: 0; text-wrap: balance; }
+    h2 { font-size: 1.2rem; line-height: 1.3; margin: 2.4rem 0 .5rem; }
+    .date { color: var(--discret); margin: .75rem 0 1.5rem; }
+    a { color: var(--vert); }
+    ul { padding-left: 1.25rem; }
+    li { margin: .4rem 0; }
+    dl { margin: 1rem 0; border-top: 1px solid var(--trait); }
+    dl > div { padding: .85rem 0; border-bottom: 1px solid var(--trait); }
+    dt { font-weight: 600; }
+    dd { margin: .15rem 0 0; }
+    .boutons { display: grid; gap: .8rem; margin: 1.6rem 0; }
+    .bouton { display: block; padding: .9rem 1.1rem; border-radius: 16px; background: var(--vert); color: var(--fond); text-decoration: none; }
+    .bouton b { display: block; font-size: 1.1rem; }
+    .captures { display: flex; gap: .7rem; overflow-x: auto; margin: 1.5rem 0; padding-bottom: .4rem; }
+    .captures img { height: 380px; width: auto; border-radius: 14px; border: 1px solid var(--trait); }
+  </style>
+</head>
+<body>
+<main>
+  <div class="entete"><img src="icone.png" alt=""><h1>Sentiers et Pistes</h1></div>
+  <p>Touchez un point sur la carte : l'appli trouve le chemin et vous guide, même sans réseau. À pied, à vélo, ou en 4x4 par les pistes. Gratuite, sans compte, sans publicité, sans suivi.</p>
+
+  <div class="boutons">
+    <a class="bouton" href="https://github.com/MrTeliot38/ma-rando-infos/releases/latest/download/SentiersEtPistes.apk"><b>Android</b>Télécharger l'appli (Android 9 ou plus récent)</a>
+    <a class="bouton" href="app/"><b>iPhone</b>Ouvrir la version web, dans Safari</a>
+  </div>
+
+  <div class="captures">
+    <img src="captures/guidage.jpg" alt="Guidage, avec la carte orientée vers l'avant">
+    <img src="captures/velo.jpg" alt="Un trajet à vélo avec durée, dénivelé et types de voies">
+    <img src="captures/idees.jpg" alt="Liste des idées de randos les plus proches">
+    <img src="captures/dessin.jpg" alt="Parcours dessiné point par point sur la carte">
+  </div>
+
+  <h2>Installer sur Android</h2>
+  <ol>
+    <li>Touchez le bouton Android ci-dessus, depuis le téléphone.</li>
+    <li>Ouvrez le fichier. Android demande d'autoriser l'installation depuis votre navigateur : acceptez, puis touchez Installer.</li>
+  </ol>
+
+  <h2>Installer sur iPhone</h2>
+  <ol>
+    <li>Ouvrez cette page dans Safari et touchez le bouton iPhone.</li>
+    <li>Touchez le bouton Partager, puis « Sur l'écran d'accueil ».</li>
+    <li>Lancez l'appli depuis son icône et autorisez la position.</li>
+  </ol>
+  <p>Sur iPhone, l'écran doit rester allumé pendant le guidage : un mode « Poche » l'assombrit. Cette version est récente et a moins de fonctions que celle d'Android.</p>
+
+  <h2>Cartes et réseau</h2>
+  <p>Avec du réseau, il n'y a rien à préparer : la carte s'affiche, et les chemins du secteur se chargent une fois (environ 10 Mo). Pour partir sans réseau, téléchargez votre zone avant, en Wi-Fi : l'appli annonce la taille.</p>
+
+  <h2>À savoir</h2>
+  <p>Cette appli aide à s'orienter, elle ne remplace ni la prudence, ni le balisage, ni une carte. Respectez les panneaux et les fermetures de massif. Elle n'est éditée ni par l'IGN, ni par les parcs, ni par une fédération.</p>
+  <p><a href="confidentialite.html">Politique de confidentialité</a> · <a href="https://github.com/MrTeliot38/ma-rando-infos">Présentation détaillée</a> · <a href="mailto:mrteliot38@ikmail.com">mrteliot38@ikmail.com</a></p>
+  <p class="date">Cartes © IGN, © OpenMapTiles, © contributeurs OpenStreetMap. Chemins : OpenStreetMap (ODbL), mis en forme par BRouter.</p>
+</main>
+</body>
+</html>
