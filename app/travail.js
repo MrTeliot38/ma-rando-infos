@@ -90,6 +90,8 @@ async function demander(quoi, m) {
     for (const cle of l) if (!await c.match(BASE + 'garde/' + cle)) s += taille(index, cle)
     return {ok: s}
   }
+  // Endroit inconnu de la liste gardée : elle a pu s'agrandir depuis.
+  if (z?.[0].some(p => !carres([p], 0).size) && Date.now() - lu > 6e4) await lireIndex(true).catch(() => {})
   if (z?.[0].some(p => !carres([p], 0).size)) throw new Impossible("Le calcul de chemins couvre la France et ses abords. Cet endroit est en dehors, ou en mer.")
   for (let essai = 0; essai < 12; essai++) {
     manques.clear()
