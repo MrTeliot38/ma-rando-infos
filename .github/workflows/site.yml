@@ -1,7 +1,7 @@
 name: Site et chemins
 
 # Met en ligne la page de confidentialité, la version web (app/) et les chemins de France (app/chemins/).
-# Les chemins sont repris chez brouter.de une fois par mois ; entre-temps, on garde ceux du mois.
+# Les chemins sont repris chez brouter.de une fois par mois, ou si ce fichier change ; entre-temps, on garde ceux du mois.
 on:
   push: { branches: [main] }
   schedule: [{ cron: "41 3 5 * *" }]
@@ -22,21 +22,21 @@ jobs:
       - name: Retrouver les chemins du mois
         id: garde
         uses: actions/cache/restore@v4
-        with: { path: chemins, key: chemins-aucun, restore-keys: chemins- }
+        with: { path: chemins, key: chemins-aucun, restore-keys: "chemins-${{ hashFiles('.github/workflows/site.yml', 'outils/preparer_chemins.py') }}-" }
       - name: Reprendre les chemins
         id: neufs
         if: steps.garde.outputs.cache-matched-key == '' || github.event_name == 'schedule' || inputs.chemins
         run: |
           mkdir rd5
           # Un fichier après l'autre : brouter.de est un petit serveur.
-          for n in W5_N40 W5_N45 E0_N40 E0_N45 E5_N40 E5_N45; do
+          for n in W10_N45 W5_N40 W5_N45 E0_N40 E0_N45 E0_N50 E5_N40 E5_N45; do
             curl -fsS --retry 4 --retry-delay 20 --retry-all-errors -A "SentiersEtPistes-site" -o "rd5/$n.rd5" "https://brouter.de/brouter/segments4/$n.rd5"
           done
           python3 outils/preparer_chemins.py rd5 neufs
           # Un fichier tronqué ne doit pas remplacer les chemins en place.
           test "$(du -sm neufs | cut -f1)" -gt 500
           rm -rf chemins rd5 && mv neufs chemins
-          echo "cle=chemins-$(date +%Y%m%d)-${{ github.run_id }}" >> "$GITHUB_OUTPUT"
+          echo "cle=chemins-${{ hashFiles('.github/workflows/site.yml', 'outils/preparer_chemins.py') }}-$(date +%Y%m%d)-${{ github.run_id }}" >> "$GITHUB_OUTPUT"
       - name: Garder les chemins
         if: steps.neufs.outputs.cle != ''
         uses: actions/cache/save@v4
